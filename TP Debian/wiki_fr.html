@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wiki Debian - Page d'Accueil</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="images/icon.ico" />
+  </head>
+
+  <body class="page">
+    <header class="header">
+      <div class="header-flags">
+        <a href="wiki_fr.html">
+          <img src="images/Flag_of_France.svg" alt="Français" width="30" />
+        </a>
+        <a href="wiki_en.html">
+          <img
+            src="images/Flag_of_the_United_States.svg"
+            alt="English"
+            width="30"
+          />
+        </a>
+      </div>
+
+      <a href="#home">
+        <img src="images/logo_debian.svg" alt="Logo Debian" width="60" />
+      </a>
+
+      <nav>
+        <ul>
+          <li><a href="#install-sec">Installation</a></li>
+          <li><a href="#about-sec">À propos</a></li>
+          <li><a href="#join-sec">Rejoindre</a></li>
+          <li><a href="#blog-sec">Blog</a></li>
+          <li><a href="#contact-sec">Contact</a></li>
+          <li><a href="#home">Wiki</a></li>
+        </ul>
+
+        <div class="search-box">
+          <input type="search" placeholder="Rechercher..." />
+          <input type="image" src="images/icon_search.svg" alt="Recherche" />
+        </div>
+
+        <div class="menu">
+          <input
+            type="image"
+            src="images/menu-svgrepo-com (1).svg"
+            alt="Menu"
+          />
+        </div>
+      </nav>
+
+      <div class="line"></div>
+    </header>
+
+    <main>
+      <h1 id="home">Bienvenue sur le Wiki Debian</h1>
+
+      <section class="solo-sec" id="install-sec">
+        <img
+          src="images/Debian_CM_Vertical.svg"
+          alt="Logo Debian"
+          class="img"
+        />
+        <div class="info">
+          <p>
+            <strong
+              >Informations importantes sur la dernière version stable</strong
+            >
+          </p>
+          <ul>
+            <li>
+              <a
+                href="https://wiki.debian.org/DebianReleases#Production_Releases"
+                target="_blank"
+                >Autres versions de Debian & EOL</a
+              >
+            </li>
+            <li>
+              <a href="https://www.debian.org/CD/" target="_blank"
+                >Téléchargement</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://www.debian.org/releases/stable/installmanual"
+                target="_blank"
+                >Manuel d'installation</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://www.debian.org/releases/stable/amd64/release-notes/ch-upgrading.html"
+                target="_blank"
+                >Mise à jour (architecture)</a
+              >
+            </li>
+            <li>
+              <a href="https://wiki.debian.org/DebianReleases" target="_blank"
+                >Versions de Debian</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://www.debian.org/releases/stable/releasenotes"
+                target="_blank"
+                >Notes de publication</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://www.debian.org/releases/stable/amd64/release-notes/ch-whats-new.html"
+                target="_blank"
+                >Nouveautés (architecture)</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://www.debian.org/releases/stable/amd64/release-notes/ch-information.html"
+                target="_blank"
+                >Problèmes connus (architecture)</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://www.debian.org/releases/stable/errata"
+                target="_blank"
+                >Errata</a
+              >
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="sec" id="free-soft-sec">
+        <h2>Philosophie : Logiciel Libre</h2>
+        <p>
+          Debian est un projet bénévole dédié aux principes du Logiciel Libre.
+          Tous ses paquets respectent les Directives Debian pour le Logiciel
+          Libre (DFSG).
+        </p>
+        <p>
+          Les utilisateurs peuvent partager, modifier et contribuer librement,
+          assurant un système transparent et ouvert.
+        </p>
+        <ul>
+          <li><strong>Liberté 0</strong> : Exécuter le programme.</li>
+          <li><strong>Liberté 1</strong> : Étudier et modifier le code.</li>
+          <li><strong>Liberté 2</strong> : Redistribuer des copies.</li>
+          <li><strong>Liberté 3</strong> : Partager vos améliorations.</li>
+        </ul>
+      </section>
+
+      <section class="sec" id="table-sec">
+        <h2>Découvrir Debian par Thème</h2>
+        <div class="table-wrapper">
+          <table class="tbl">
+            <tr>
+              <th>Debian</th>
+              <th>Utilisateurs</th>
+              <th>Administrateurs</th>
+              <th>Développeurs</th>
+            </tr>
+            <tr>
+              <td>Nouvelles</td>
+              <td>Environnements de bureau</td>
+              <td>Logiciels</td>
+              <td>Développement Debian</td>
+            </tr>
+            <tr>
+              <td>Introduction rapide</td>
+              <td>Gestion des applications</td>
+              <td>Services réseaux</td>
+              <td>Programmation</td>
+            </tr>
+            <tr>
+              <td>Communauté</td>
+              <td>Accessibilité</td>
+              <td>Serveurs</td>
+              <td>Créer des paquets</td>
+            </tr>
+          </table>
+        </div>
+      </section>
+
+      <section class="sec" id="about-sec">
+        <h2>À propos de ce Wiki</h2>
+        <p>
+          Ce wiki propose de la documentation, des guides et des outils pour les
+          utilisateurs et développeurs Debian.
+        </p>
+        <p>
+          Que vous soyez débutant ou expérimenté, vous trouverez ici tout ce
+          dont vous avez besoin.
+        </p>
+      </section>
+
+      <section class="sec" id="join-sec">
+        <h2>Contribuer et nous rejoindre</h2>
+        <ul>
+          <li><strong>Communauté</strong> : Forums, listes, IRC.</li>
+          <li><strong>Documentation</strong> : Traductions, mises à jour.</li>
+          <li><strong>Développement</strong> : Packaging, contributions.</li>
+        </ul>
+      </section>
+
+      <section class="sec" id="hardware-sec">
+        <h2>Support matériel</h2>
+        <ul>
+          <li><strong>Architectures courantes</strong> : amd64, i386, ARM…</li>
+          <li><strong>Matériel rare</strong> : PowerPC, MIPS…</li>
+        </ul>
+      </section>
+
+      <section class="sec carousel" id="blog-sec">
+        <h2>Dernières nouvelles du Blog Debian</h2>
+
+        <button class="arrow prev">❮</button>
+
+        <div class="blog-wrapper">
+          <div class="blog-items">
+            <article class="post">
+              <h3>Mise à jour de maintenance</h3>
+              <p>
+                Debian 12.3 apporte des corrections de sécurité et de stabilité.
+              </p>
+              <p><small>Publié le 1 déc. 2025</small></p>
+            </article>
+
+            <article class="post">
+              <h3>Appel aux contributions</h3>
+              <p>Traduisez, corrigez et améliorez le wiki Debian.</p>
+              <p><small>Publié le 1 déc. 2025</small></p>
+            </article>
+
+            <article class="post">
+              <h3>Sécurité et paquets</h3>
+              <p>
+                Vérifications renforcées pour garantir l'origine des paquets.
+              </p>
+              <p><small>Publié le 1 déc. 2025</small></p>
+            </article>
+          </div>
+        </div>
+
+        <button class="arrow next">❯</button>
+      </section>
+    </main>
+
+    <footer class="footer" id="contact-sec">
+      <div class="footer-contact">
+        <a href="#home">
+          <img src="images/debian_icon.svg" alt="Logo Debian" width="60" />
+        </a>
+        <div class="social">
+          <a><img src="images/icon_instagram.svg" width="40" /></a>
+          <a><img src="images/icon_mail.svg" width="40" /></a>
+          <a><img src="images/icon_book.svg" width="40" /></a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <small>&copy; 2025 Projet Debian</small>
+        <small>Site développé par : Rayane Nathan Lenny</small>
+      </div>
+    </footer>
+
+    <script src="carousel.js"></script>
+  </body>
+</html>
